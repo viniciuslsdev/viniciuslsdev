@@ -84,11 +84,11 @@ public class Marcus {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=viniciuslsdev&theme=dark&background=0D1117&ring=F89820&fire=F89820&currStreakLabel=F89820&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&hide_border=true&locale=pt_BR" alt="Sequência de commits"/>
+<img src="https://streak-stats.demolab.com?user=viniciuslsdev&theme=dark&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=39D353&dates=8B949E&hide_border=true&locale=pt_BR" alt="Sequência de commits"/>
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/f89820/viniciuslsdev" alt="Gráfico de contribuições"/>
+<img src="https://ghchart.rshah.org/39d353/viniciuslsdev" alt="Gráfico de contribuições"/>
 
 </div>
 
