@@ -1,52 +1,38 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=210&section=header&text=Marcus%20Vinicius&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Java%20Developer%20em%20forma%C3%A7%C3%A3o%20%E2%98%95&descSize=20&descAlignY=60" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:8b5cf6,100:f472b6&height=210&section=header&text=Marcus%20Vinicius&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvimento%20de%20Sistemas%20%7C%20Back-end&descSize=20&descAlignY=60" alt="Banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=620&lines=System.out.println(%22Ol%C3%A1%2C+mundo!%22)%3B;Dev+Back-end+em+forma%C3%A7%C3%A3o;Java+%E2%98%95+Spring+Boot+%F0%9F%8D%83;Compilando+o+meu+futuro+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudante+de+Desenvolvimento+de+Sistemas;Foco+em+Back-end+com+Java+%E2%98%95;Spring+Boot+%7C+Node.js+%7C+React;Aprendendo+e+construindo+todo+dia+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
 
 ---
 
-## ☕ Sobre mim
+## 👋 Sobre mim
 
-Oi! Eu sou o **Marcus Vinicius da Silva Lopes**, tenho 16 anos e estudo na **EEEP Doutor Salomão Alves de Moura**, em Aracoiaba, no Ceará. Estou no 2º ano do Ensino Médio, cursando **Desenvolvimento de Sistemas**, e foi nesse curso que descobri o quanto eu gosto de programar e de entender como as coisas funcionam por trás de uma aplicação.
+Oi! Eu sou o **Marcus Vinicius da Silva Lopes**, tenho 16 anos e moro no Ceará. Estudo na **EEEP Doutor Salomão Alves de Moura**, em Aracoiaba, onde estou no 2º ano do Ensino Médio integrado ao curso de **Desenvolvimento de Sistemas**. Foi nesse curso que a programação deixou de ser curiosidade e virou algo que eu quero levar como profissão.
 
-Tenho interesse em toda a área de desenvolvimento, mas é no **back-end** que eu me encontro, principalmente com **Java e Spring Boot**: APIs, regras de negócio, bancos de dados e segurança. Meu objetivo é ingressar na área como desenvolvedor back-end, e por isso estou sempre estudando e criando projetos para evoluir um pouco mais a cada dia.
+Gosto de toda a área de desenvolvimento, mas é no **back-end** que eu me sinto mais em casa: construir APIs, organizar regras de negócio, modelar bancos de dados e pensar em segurança. Minha base principal é o **Java com Spring Boot e Spring Security**, e também uso **Node.js com TypeScript** e **React** para entender o projeto como um todo, do servidor até a tela do usuário.
 
-```java
-public class Marcus {
-
-    private final String curso = "Desenvolvimento de Sistemas";
-    private final String foco = "Back-end";
-    private final String[] stack = {"Java", "Spring Boot", "Spring Security", "PostgreSQL"};
-
-    public void estudar() {
-        while (true) {
-            aprender();
-            codar();
-            commitar();
-        }
-    }
-}
-```
+No dia a dia eu trabalho no **Linux (Fedora)**, com Git e GitHub para versionar tudo o que faço. Gosto de aprender na prática, errando, corrigindo e melhorando um pouco a cada projeto. Meu objetivo é ingressar na área como **desenvolvedor back-end**, e este perfil é onde eu vou registrando essa evolução.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-**☕ Back-end** (com Spring Security na bagagem)
+**⚙️ Back-end**
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven,nodejs,ts,js" alt="Back-end"/>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,js,maven" alt="Back-end"/>
 
 **🎨 Front-end**
 
@@ -75,8 +61,8 @@ public class Marcus {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=viniciuslsdev&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=f89820&icon_color=5382a1&text_color=c9d1d9" alt="Estatísticas"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciuslsdev&layout=compact&hide_border=true&bg_color=0d1117&title_color=f89820&text_color=c9d1d9" alt="Linguagens"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=viniciuslsdev&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9" alt="Estatísticas"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciuslsdev&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Linguagens"/>
 
 </div>
 
@@ -84,8 +70,8 @@ public class Marcus {
 
 <div align="center">
 
-☕ *Em constante evolução, um commit de cada vez.*
+💻 *Em constante evolução, um commit de cada vez.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382a1,100:f89820&height=100&section=footer" alt="Rodapé"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:8b5cf6,100:22d3ee&height=100&section=footer" alt="Rodapé"/>
 
 </div>
