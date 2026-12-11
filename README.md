@@ -20,7 +20,7 @@
 
 ---
 
-## ☕ Sobre mim
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=2000&pause=100000&color=F89820&vCenter=true&repeat=false&width=500&height=45&lines=%E2%98%95+Sobre+mim" alt="Sobre mim"/>
 
 Oi! Eu sou o **Marcus Vinicius da Silva Lopes**, tenho 16 anos e moro no Ceará. Estudo na **EEEP Doutor Salomão Alves de Moura**, em Aracoiaba, onde estou no 2º ano do Ensino Médio integrado ao curso de **Desenvolvimento de Sistemas**. Foi nesse curso que a programação deixou de ser curiosidade e virou algo que eu quero levar como profissão.
 
@@ -51,7 +51,7 @@ public class Marcus {
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=2000&pause=100000&color=F89820&vCenter=true&repeat=false&width=600&height=45&lines=Tecnologias+e+ferramentas" alt="Tecnologias e ferramentas"/>
 
 **☕ Back-end**
 
@@ -71,7 +71,7 @@ public class Marcus {
 
 ---
 
-## 🌱 Foco atual
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=2000&pause=100000&color=F89820&vCenter=true&repeat=false&width=500&height=45&lines=Foco+atual" alt="Foco atual"/>
 
 - ☕ Aprofundar em **Java** e **Spring Boot**
 - 🔐 Estudar autenticação e segurança com **Spring Security**
@@ -80,12 +80,15 @@ public class Marcus {
 
 ---
 
-## 📊 Estatísticas do GitHub
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=2000&pause=100000&color=F89820&vCenter=true&repeat=false&width=600&height=45&lines=Atividade+no+GitHub" alt="Atividade no GitHub"/>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=viniciuslsdev&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=f89820&icon_color=5382a1&text_color=c9d1d9" alt="Estatísticas"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciuslsdev&layout=compact&hide_border=true&bg_color=0d1117&title_color=f89820&text_color=c9d1d9" alt="Linguagens"/>
+<img src="https://streak-stats.demolab.com?user=viniciuslsdev&theme=dark&background=0D1117&ring=F89820&fire=F89820&currStreakLabel=F89820&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&hide_border=true&locale=pt_BR" alt="Sequência de commits"/>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/f89820/viniciuslsdev" alt="Gráfico de contribuições"/>
 
 </div>
 
